@@ -4,6 +4,8 @@
 # Implemented 2000 by Neil Hodgson neilh@scintilla.org
 # Requires Python 3.6 or later
 
+import utils.transport
+import utils.session
 import os, pathlib, sys
 
 sys.path.append(os.path.join("..", "..", "scintilla", "scripts"))
